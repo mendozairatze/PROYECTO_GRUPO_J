@@ -1,0 +1,50 @@
+A1,CocaC,1.1,1,¡Disfruta de tu Coca-Cola bien fría!
+A2,CocaZ,1.2,1,¡Más sabor, menos azucar!
+A3,CocaL,1.2,3,¡Este es tu sabor, disfrútalo!
+A4,Fanta,1.2,2,¡Fanta Naranja es un Hit!
+A5,Chint,1.1,1,¡Disfruta la bebida cítrica número uno en el mundo!
+B1,Aguak,1.0,9,Tómate tu tiempo con Schweppes
+B2,PowrA,1.5,3,¡La pausa es poder con Powerade!
+B3,Nevada,0.7,8,¡Nevada es el agua mineral!
+B4,Pepsi,1.1,23,Pepsi: ¡Es lo que te gusta!
+B5,PepsL,1.1,3,Pepsi Light: disfruta sin calorías
+C1,PepsiZ,1.1,1,¡Cero Azucar: cero calorías!
+C2,Goldn,1.1,5,Golden: ¡El sabor de tu diversión!
+C3,SvnUp,1.2,6,7UP: mereces lo mejor
+C4,Malta,1.0,7,¡Maltín Polar: Energía natural!
+C5,Gator,1.5,9,Gatorade: ¡nada funciona mejor!
+D1,Minalba,0.65,8,Minalba: Agua pura de manantial
+D2,Ruffl,2.0,9,Disfruta tus Ruffles onduladas
+D3,Dorit,2.25,6,Doritos para los atrevidos
+D4,Cheet,1.75,1,Es cosa de Cheetos
+D5,Lays,1.5,6,A que no puedes comer solo una
+E1,Munch,0.75,3,¡Qué munchy este momento!
+E2,Platn,0.75,2,Disfruta Platanitos Caribas por sus sabor!
+E3,Yuqts,0.75,1,Disfruta Yuquitas Caribas por su sabor!
+E4,NatuC,0.85,14,Disfruta el verdadero plátano original
+E5,NatuL,0.85,13,Disfruta el verdadero sabor a limón
+F1,Savoy,0.6,11,¡Savoy con sabor venezolano!
+F2,Savo2,0.85,10,¡Savoy con sabor venezolano!
+F3,Savo3,1.0,12,¡Savoy con sabor venezolano!
+F4,Savo4,1.25,7,¡Savoy con sabor venezolano!
+F5,Savo5,1.5,3,¡Savoy con sabor venezolano!
+G1,Hrshy,0.5,4,Hershey's: El sabor de los buenos recuerdos
+G2,Hrsh2,1.0,3,Hershey's: El sabor de los buenos recuerdos
+G3,Hrsh3,1.5,5,Hershey's: El sabor de los buenos recuerdos
+G4,KitKt,1.75,6,¡Date un break, date un KitKat!
+G5,Reese,2.25,2,¡Todo por un Reese's!
+H1,CnchF,1.6,1,Cronch Flakes es enriquecido con 8 vitaminas y hierro
+H2,Azucr,1.75,0,Crocantes y deliciosas hojuelas de maíz azucaradas
+H3,ChocS,1.75,1,Formas divertidas de animales
+H4,ChocC,1.75,3,Cereal expandido con sabor a chocolate
+H5,Abcts,1.7,7,Crocante y delicioso con divertidas formas de letras
+I1,PopCr,1.85,6,Crocante y dulce en forma de divertidas esferas
+I2,PopCC,1.9,8,Sabor a chocolate en forma de divertidas esferas
+I3,Fruty,1.8,10,Forma de divertidos aros de colores con sabor a frutas
+I4,CornF,1.75,4,Tu cereal de Confianza
+I5,Zucar,1.85,1,¡Rrrrrrrriquísimas!
+J1,ChocZ,1.99,2,¡Energía para ganar!
+J2,Froot,1.99,5,¡Son Frutidiveridos!
+J3,CornP,1.95,0,¡Necesito mis bolitas Corn Pops!
+J4,PopTF,1.75,3,Delicia pegajosita para llevar
+J5,PopTC,1.75,5,Delicia pegajosita para llevar
